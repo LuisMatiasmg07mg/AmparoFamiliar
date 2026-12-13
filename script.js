@@ -1,54 +1,52 @@
-// AmparoFamiliar Logic
+// Contacto: reemplazar por el número real del estudio.
+const WHATSAPP = '56912345678';
+const waLink = (text) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
 
-document.addEventListener('DOMContentLoaded', () => {
+document.querySelectorAll('.js-wa').forEach((a) => { a.href = waLink('Hola, quisiera orientación sobre un tema de familia.'); });
+document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Testimonial Carousel
-    const cards = document.querySelectorAll('.testimonial-card');
-    const prevBtn = document.querySelector('.prev-btn');
-    const nextBtn = document.querySelector('.next-btn');
-    let currentIndex = 0;
+// Menú móvil
+const navbar = document.getElementById('navbar');
+const menuBtn = document.querySelector('.menu-btn');
+const menu = document.getElementById('menu');
+const setMenu = (open) => {
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.querySelector('.sr-only').textContent = open ? 'Cerrar menú' : 'Abrir menú';
+  navbar.classList.toggle('menu-open', open);
+};
+menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && navbar.classList.contains('menu-open')) { setMenu(false); menuBtn.focus(); }
+});
 
-    function showCard(index) {
-        cards.forEach(card => card.classList.remove('active'));
-        cards[index].classList.add('active');
-    }
+// Formulario: validación y envío por WhatsApp
+const form = document.getElementById('consulta');
+const showError = (input, show) => {
+  const err = document.getElementById('e-' + input.name);
+  input.setAttribute('aria-invalid', String(show));
+  err.hidden = !show;
+  if (show) input.setAttribute('aria-describedby', err.id); else input.removeAttribute('aria-describedby');
+};
 
-    if (prevBtn && nextBtn) {
-        prevBtn.addEventListener('click', () => {
-            currentIndex = (currentIndex > 0) ? currentIndex - 1 : cards.length - 1;
-            showCard(currentIndex);
-        });
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const { nombre, telefono, tema, mensaje } = form.elements;
+  const badName = !nombre.value.trim();
+  const badPhone = telefono.value.replace(/\D/g, '').length < 8;
+  showError(nombre, badName);
+  showError(telefono, badPhone);
+  if (badName || badPhone) { (badName ? nombre : telefono).focus(); return; }
 
-        nextBtn.addEventListener('click', () => {
-            currentIndex = (currentIndex < cards.length - 1) ? currentIndex + 1 : 0;
-            showCard(currentIndex);
-        });
-    }
+  const texto = [
+    `Hola, soy ${nombre.value.trim()}. Quisiera orientación${tema.value ? ` sobre ${tema.value.toLowerCase()}` : ''}.`,
+    mensaje.value.trim(),
+    `Mi teléfono: ${telefono.value.trim()}`,
+  ].filter(Boolean).join('\n');
 
-    // Auto Advance Testimonials
-    setInterval(() => {
-        if (nextBtn) nextBtn.click();
-    }, 7000);
-
-    // Mobile Menu
-    const toggle = document.querySelector('.menu-toogle');
-    const nav = document.querySelector('.nav-menu');
-
-    if (toggle) {
-        toggle.addEventListener('click', () => {
-            if (nav.style.display === 'flex') {
-                nav.style.display = 'none';
-            } else {
-                nav.style.display = 'flex';
-                nav.style.flexDirection = 'column';
-                nav.style.position = 'absolute';
-                nav.style.top = '100%';
-                nav.style.left = '0';
-                nav.style.width = '100%';
-                nav.style.background = 'white';
-                nav.style.padding = '20px';
-                nav.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
-            }
-        });
-    }
+  window.open(waLink(texto), '_blank', 'noopener');
+  const ok = form.querySelector('.form-ok');
+  ok.textContent = 'Abrimos WhatsApp con tu mensaje. Si prefieres, llámanos al +56 2 2222 3333.';
+  ok.hidden = false;
+  form.reset();
 });

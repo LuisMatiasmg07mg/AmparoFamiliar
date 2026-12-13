@@ -1,148 +1,197 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amparo Familiar | Abogados de Familia y Divorcios</title>
-    <meta name="description"
-        content="Acompañamiento legal con empatía. Expertos en divorcios, custodia y derechos de familia.">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;1,300&family=Cinzel+Decorative:wght@400;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amparo Familiar · Abogados de familia en Santiago</title>
+  <meta name="description" content="Abogados de familia: divorcio, cuidado personal, pensión de alimentos, relación directa y mediación. Primera conversación sin costo.">
+  <meta name="theme-color" content="#faf6ef">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Amparo Familiar · Abogados de familia">
+  <meta property="og:description" content="Divorcio, cuidado personal, pensión de alimentos y mediación. Primera conversación sin costo.">
+  <meta property="og:image" content="og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="hero.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <nav class="navbar">
-        <div class="logo">
-            <i class="fa-solid fa-hands-holding-child"></i> Amparo<span class="soft-text">Familiar</span>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo" aria-label="Amparo Familiar, inicio">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#9a4a2f"/><path d="M9 18c2.5-4 5-6 7-6s4.5 2 7 6" fill="none" stroke="#faf6ef" stroke-width="2.2" stroke-linecap="round"/><circle cx="16" cy="20.5" r="2.4" fill="#faf6ef"/></svg>
+        Amparo <span>Familiar</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="sr-only">Abrir menú</span><span class="menu-line"></span><span class="menu-line"></span>
+      </button>
+      <nav id="menu" class="nav-menu" aria-label="Principal">
+        <a href="#areas">Áreas</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto" class="btn btn-primary btn-sm">Hablemos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Acompañamiento legal para tu familia, con calma y claridad</h1>
+          <p class="hero-lead">Sabemos que estás pasando por un momento difícil. Te explicamos tus opciones en palabras simples y te acompañamos en cada etapa del proceso.</p>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary">Agenda una primera conversación</a>
+            <a href="#areas" class="btn btn-text">Ver áreas de atención</a>
+          </div>
+          <p class="hero-note"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> La primera conversación no tiene costo ni compromiso.</p>
         </div>
-        <ul class="nav-menu">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Nuestra Misión</a></li>
-            <li><a href="#testimonios">Historias</a></li>
-            <li><a href="#contacto" class="btn-warm">Hablemos</a></li>
+        <div class="hero-media">
+          <img src="hero.webp" alt="Manos de una familia unidas sobre una mesa de madera" width="1024" height="1024" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section id="areas" class="section areas" aria-labelledby="areas-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="areas-title">En qué podemos ayudarte</h2>
+          <p>Nos dedicamos solo a derecho de familia. Así conocemos bien los tribunales, los plazos y lo que suele preocupar a cada familia.</p>
+        </div>
+        <ul class="areas-grid">
+          <li><h3>Divorcio</h3><p>De mutuo acuerdo o unilateral, incluyendo el acuerdo completo y suficiente.</p></li>
+          <li><h3>Cuidado personal</h3><p>Definir con quién viven los hijos, siempre con su interés superior como guía.</p></li>
+          <li><h3>Pensión de alimentos</h3><p>Demandas, aumentos, rebajas y cobro de pensiones adeudadas.</p></li>
+          <li><h3>Relación directa y regular</h3><p>Acuerdos de visitas claros y realistas para ambos padres.</p></li>
+          <li><h3>Mediación familiar</h3><p>Te preparamos y acompañamos en la mediación previa que exige la ley.</p></li>
+          <li><h3>Compensación económica</h3><p>Protegemos a quien dejó de trabajar o trabajó menos por cuidar la familia.</p></li>
         </ul>
-        <div class="menu-toogle"><i class="fa-solid fa-bars"></i></div>
-    </nav>
-
-    <header id="inicio" class="hero">
-        <div class="hero-content fade-in">
-            <h1>Recuperando la <br><span class="highlight">Armonía Familiar</span></h1>
-            <p>Sabemos que atraviesa un momento difícil. Estamos aquí para guiarle con sensibilidad, respeto y
-                soluciones legales sólidas.</p>
-            <a href="#contacto" class="btn-primary">Consulta sin Costo</a>
-        </div>
-        <div class="wave-bottom">
-            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
-                <path fill="#fdfbf7" fill-opacity="1"
-                    d="M0,224L60,213.3C120,203,240,181,360,181.3C480,181,600,203,720,224C840,245,960,267,1080,261.3C1200,256,1320,224,1380,208L1440,192L1440,320L1380,320C1320,320,1200,320,1080,320C960,320,840,320,720,320C600,320,480,320,360,320C240,320,120,320,60,320L0,320Z">
-                </path>
-            </svg>
-        </div>
-    </header>
-
-    <section id="nosotros" class="section about">
-        <div class="container">
-            <h2 class="section-title">Más que abogados, aliados</h2>
-            <div class="cards-grid">
-                <div class="soft-card">
-                    <div class="icon-circle"><i class="fa-solid fa-heart"></i></div>
-                    <h3>Empatía Total</h3>
-                    <p>Entendemos el dolor emocional detrás de cada trámite legal.</p>
-                </div>
-                <div class="soft-card">
-                    <div class="icon-circle"><i class="fa-solid fa-shield-cat"></i></div>
-                    <h3>Protección Infantil</h3>
-                    <p>El bienestar de los niños es nuestra brújula innegociable.</p>
-                </div>
-                <div class="soft-card">
-                    <div class="icon-circle"><i class="fa-solid fa-hand-holding-dollar"></i></div>
-                    <h3>Acuerdos Justos</h3>
-                    <p>Buscamos la equidad financiera para asegurar su futuro.</p>
-                </div>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <section id="testimonios" class="section testimonials">
-        <div class="container">
-            <h2 class="section-title">Familias que han seguido adelante</h2>
-            <div class="testimonial-slider">
-                <div class="testimonial-card active">
-                    <p class="quote">"Gracias a Amparo Familiar, logré un acuerdo de custodia que priorizó a mis hijos.
-                        Su calidez humana hizo toda la diferencia en este proceso tan doloroso."</p>
-                    <div class="author">
-                        <img src="https://randomuser.me/api/portraits/women/42.jpg" alt="Cliente">
-                        <span>Carolina M.</span>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <p class="quote">"Me sentí escuchado y protegido. No solo resolvieron el divorcio, sino que me
-                        ayudaron a entender mis derechos con mucha paciencia."</p>
-                    <div class="author">
-                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Cliente">
-                        <span>Roberto S.</span>
-                    </div>
-                </div>
-                <div class="controls">
-                    <button class="prev-btn"><i class="fa-solid fa-arrow-left"></i></button>
-                    <button class="next-btn"><i class="fa-solid fa-arrow-right"></i></button>
-                </div>
-            </div>
-        </div>
+    <section id="proceso" class="section proceso" aria-labelledby="proceso-title">
+      <div class="container proceso-grid">
+        <h2 id="proceso-title">Cómo trabajamos</h2>
+        <ol class="pasos">
+          <li>
+            <h3>Te escuchamos</h3>
+            <p>Una primera conversación sin costo, presencial o por videollamada, para entender tu situación.</p>
+          </li>
+          <li>
+            <h3>Plan y honorarios claros</h3>
+            <p>Te explicamos los caminos posibles, los tiempos aproximados y cuánto cuesta cada uno, por escrito.</p>
+          </li>
+          <li>
+            <h3>Te acompañamos hasta el final</h3>
+            <p>Te mantenemos al tanto de cada paso y respondemos tus dudas por WhatsApp o correo.</p>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section id="contacto" class="section contact">
-        <div class="container contact-wrapper">
-            <div class="contact-text">
-                <h2>Estamos para escucharle</h2>
-                <p>Cuéntenos su situación en confianza. Damos el primer paso juntos hacia su tranquilidad.</p>
-                <ul class="contact-list">
-                    <li><i class="fa-solid fa-phone"></i> +56 2 2222 3333</li>
-                    <li><i class="fa-solid fa-envelope"></i> ayuda@amparofamiliar.cl</li>
-                </ul>
-            </div>
-            <form class="warm-form">
-                <div class="form-group">
-                    <label>Su Nombre</label>
-                    <input type="text" required>
-                </div>
-                <div class="form-group">
-                    <label>Teléfono de Contacto</label>
-                    <input type="tel" required>
-                </div>
-                <div class="form-group">
-                    <label>¿Cómo podemos ayudarle?</label>
-                    <textarea rows="4"></textarea>
-                </div>
-                <button type="submit" class="btn-submit">Solicitar Apoyo</button>
-            </form>
+    <section id="testimonios" class="section testimonios" aria-labelledby="test-title">
+      <div class="container">
+        <h2 id="test-title">Familias que han seguido adelante</h2>
+        <div class="test-grid">
+          <figure class="test-card">
+            <blockquote>“Logramos un acuerdo de cuidado personal que priorizó a mis hijos. La calidez del equipo hizo toda la diferencia en un proceso tan doloroso.”</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">CM</span> Carolina M. · Cuidado personal</figcaption>
+          </figure>
+          <figure class="test-card">
+            <blockquote>“Me sentí escuchado. No solo resolvieron el divorcio, también me ayudaron a entender mis derechos con mucha paciencia.”</blockquote>
+            <figcaption><span class="avatar" aria-hidden="true">RS</span> Roberto S. · Divorcio</figcaption>
+          </figure>
         </div>
+      </div>
     </section>
 
-    <footer class="footer">
-        <p>&copy; 2026 Amparo Familiar. Construyendo nuevos comienzos. | Creado por LMMG</p>
-    </footer>
+    <section id="preguntas" class="section faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+        <div class="faq-list">
+          <details>
+            <summary>¿Cuánto cuesta la primera conversación?</summary>
+            <p>Nada. En esa reunión te explicamos tus opciones y, si decides seguir, te enviamos un presupuesto por escrito antes de empezar.</p>
+          </details>
+          <details>
+            <summary>¿Tengo que ir a mediación antes de demandar?</summary>
+            <p>En materias de pensión de alimentos, cuidado personal y relación directa y regular, la ley exige una mediación previa antes de ir a tribunales. Te acompañamos en esa etapa.</p>
+          </details>
+          <details>
+            <summary>¿Puedo divorciarme si la otra persona no quiere?</summary>
+            <p>Sí. Existe el divorcio unilateral, que requiere acreditar un tiempo mínimo de cese de la convivencia. En la primera conversación revisamos tu caso.</p>
+          </details>
+          <details>
+            <summary>¿Atienden fuera de Santiago?</summary>
+            <p>Sí. Muchas gestiones se hacen por videollamada y las audiencias pueden ser telemáticas según el tribunal.</p>
+          </details>
+        </div>
+      </div>
+    </section>
 
-    <!-- WhatsApp -->
-    <a href="https://wa.me/56912345678" class="whatsapp-bubble">
-        <i class="fa-brands fa-whatsapp"></i>
-        <span class="bubble-text">¿Necesitas hablar?</span>
-    </a>
+    <section id="contacto" class="section contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <h2 id="contact-title">Estamos para escucharte</h2>
+          <p>Cuéntanos brevemente tu situación. Te contactamos dentro del mismo día hábil. Todo lo que nos cuentes es confidencial.</p>
+          <ul class="contact-list">
+            <li><span>Teléfono</span><a href="tel:+56222223333">+56 2 2222 3333</a></li>
+            <li><span>Correo</span><a href="mailto:ayuda@amparofamiliar.cl">ayuda@amparofamiliar.cl</a></li>
+            <li><span>Horario</span>Lunes a viernes, 9:00 a 19:00</li>
+          </ul>
+        </div>
 
-    <script src="script.js"></script>
+        <form class="form" id="consulta" novalidate>
+          <div class="form-ok" role="status" hidden></div>
+          <div class="field">
+            <label for="f-nombre">Tu nombre</label>
+            <input id="f-nombre" name="nombre" autocomplete="name" required>
+            <p class="field-error" id="e-nombre" hidden>Escribe tu nombre.</p>
+          </div>
+          <div class="field">
+            <label for="f-telefono">Teléfono</label>
+            <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="+56 9" required>
+            <p class="field-error" id="e-telefono" hidden>Escribe un teléfono para llamarte.</p>
+          </div>
+          <div class="field">
+            <label for="f-tema">Tema</label>
+            <select id="f-tema" name="tema">
+              <option value="">Aún no lo sé</option>
+              <option>Divorcio</option>
+              <option>Cuidado personal</option>
+              <option>Pensión de alimentos</option>
+              <option>Relación directa y regular</option>
+              <option>Mediación familiar</option>
+              <option>Compensación económica</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-mensaje">¿Cómo podemos ayudarte? <span class="optional">(opcional)</span></label>
+            <textarea id="f-mensaje" name="mensaje" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Solicitar contacto</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Amparo Familiar · Abogados de familia</p>
+      <p>Sitio por LMMG</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float js-wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 0 1 8.413 3.488 11.82 11.82 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.83 9.83 0 0 0 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
